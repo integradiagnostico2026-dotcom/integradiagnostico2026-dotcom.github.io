@@ -1,0 +1,1 @@
+# integradiagnostico2026-dotcom.github.io
